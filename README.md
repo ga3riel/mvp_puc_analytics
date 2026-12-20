@@ -37,7 +37,7 @@ Com a aproximação de regras mais rígidas de etiquetagem — passando da refer
 
 - **H1 — Evolução regulatória e de portfólio ($2023 \rightarrow 2025$):** O catálogo certificado cresceu e deslocou sua distribuição de IDRS para patamares mais altos, reduzindo drasticamente a cauda de modelos antigos de baixa eficiência (velocidade fixa e R-410A).
 - **H2 — Consistência técnica por segmento:** Indicadores técnicos (Tipo, Rotação e Fluido Refrigerante) explicam parte relevante do IDRS, mas comparações de consumo e eficiência só são válidas dentro da mesma faixa de $\text{BTU/h}$ e tipo, evitando confusão de escala (ex.: *Split Hi-Wall* vs. *Janela*).
-- **H3 — Retorno financeiro marginal (simulação 1, 5 e 10 anos):** Um IDRS superior dentro do mesmo segmento tende a reduzir o custo energético anual; contudo, na camada de preços majoritariamente sintética (`Origem_Preco`), o *payback* deve ser tratado apenas como simulação marginal de cenários, nunca como cotação oficial de varejo.
+- **H3 — Retorno financeiro marginal (simulação 1 ano):** Um IDRS superior dentro do mesmo segmento tende a reduzir o custo energético anual;
 
 ---
 
