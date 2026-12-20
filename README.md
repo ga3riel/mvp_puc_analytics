@@ -27,9 +27,9 @@ Com a aproximação de regras mais rígidas de etiquetagem — passando da refer
 **1. Como o catálogo evoluiu em volume, distribuição de IDRS, rotação variável (*inverter*) e fluido refrigerante (R-32 vs. R-410A)?**
    (inverter é um modo rotação do motor mais economico que varia a velocidade da rotação de acordo com o uso, e não de maneira fixa como era antes, com impacto no consumo e na variabilidade térmica da refrigeração do ambiente. O Fluido R-32 é um padráo de gás mais recente e mais ecológico sendo sensivelmente menos prejudicial a camada de ozonio por exemplo e sendo mais eficiente energéticamente)
    
-**3. Quais atributos técnicos explicam a eficiência? Qual o impacto das evoluções na economia de energia?**
+**3. Qual o impacto da evolução técnica e regulatória na economia de energia? Quanto dos atributos técnicos impactam na economia?**
 
-**4. Qual é a economia financeira potencial anual ao escolher modelos mais eficientes em comparação à referência fixa de 2023 (cenário tarifário Light RJ 2026)?**
+**4. Qual é a economia financeira potencial anual ao escolher modelos mais eficientes em comparação à uma referência fixa de 2023 (com o cenário tarifário da Light na cidade do Rio de Janeiro, em 2026)?**
 
 ---
 
