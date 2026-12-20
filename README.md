@@ -8,7 +8,7 @@ Aluno: Gabriel Pinto de Lira do Nascimento Matricula: 4052026000244
 
 Pós Graduação em Machine Learning e Analytics | Sprint 3
 
-MVP - Setembro de 2026
+MVP - Dezembro de 2026
 
 # MVP — Pós-Graduação em Análise de Dados (PUC)
 
