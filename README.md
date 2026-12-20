@@ -70,8 +70,10 @@ Para facilitar a leitura imediata em todo o notebook:
   - Dois registros da marca **CONSUL** (`CBR09C/CBS09C` e `CBR12C/CBS12C`) apresentaram erro de formatação decimal ($\text{IDRS} = 55,00$). A correção foi aplicada em coluna derivada (`IDRS_corrigido`), mantendo `IDRS_bruto` e a *flag* `Flag_IDRS_55_corrigido` intactas para rastreabilidade.
 - **D2 — Deduplicação, padronização de chaves e sinalização de BTU truncado:**
   - Normalização de `Marca` (ex.: unificação de `KOMECO` e `Komeco`), remoção de 3 duplicatas exatas em 2025 ($1.511 \rightarrow 1.508$), e sinalização dos 3 registros da **GREE** com capacidade truncada ($12$, $30$, $120\text{ Btu/h}$) via `Flag_BTU_truncado`.
-- **D3 — Separação estrita da camada de preços sintéticos:**
-  - Na planilha auxiliar de preços (1.470 modelos), apenas 23 registros possuem origem `existente_planilha` (demais são estimativas/sintéticos). Por transparência metodológica, a simulação de *payback* permanece separada da análise principal do INMETRO.
+    
+- **D3 — Limpeza e seleção:**
+  - Foram retirados cerca de 29 registros que indicavam discrepância no consumo anual bem como na nota IRDS ao se comparar aos demais. 
+
 
 ---
 
@@ -133,10 +135,9 @@ mvp_puc_analytics/
 
 ## 8. Limitações Conhecidas
 
-- **Catálogo $\ne$ Market Share:** As tabelas do INMETRO listam modelos homologados, não volume de vendas ou consumo real da frota instalada no país.
+- **Catálogo $\ne$ Market Share:** As tabelas do INMETRO listam modelos homologados, não volume de vendas ou consumo real dos equipamentos instalada no país.
 - **Anomalias na fonte pública:** Correções como D1 (`CONSUL = 55,00 -> 5,50`) baseiam-se em evidência de domínio e inspeção, não em retificação oficial publicada pelo órgão.
 - **Campos estruturalmente ausentes:** Colunas como `Modelo` (Janela) vs. `Unidade Interna/Externa` (Split) e `Se outro fluido refrigerante, especificar` são nulas por característica do esquema, não por falha de coleta.
-- **Camada de preços:** Estimativas financeiras de *payback* não incluem frete, instalação elétrica ou manutenção, e utilizam majoritariamente preços sintéticos fora da análise principal.
 
 ---
 
