@@ -176,6 +176,14 @@ Por fim, **H3** reforça o limite da leitura financeira: a simulação de econom
 
 ---
 
+- Extremo contra extremo: compara o melhor consumo de 2025 contra o pior consumo de 2023 na mesma faixa (Ref_Pior_2023_kWh). Como o pior modelo de 2023 é um único ponto extremo, a economia máxima tende a ficar bem acima do ganho típico da mediana.
+
+- Anomalias de consumo residual: embora o código filtre Consumo_kWh_num >= 100 (e respeite Flag_Consumo_anomalo quando disponível), valores muito baixos ainda podem passar
+
+- Mistura de tecnologias/tipos na mesma faixa: se o pior modelo de 2023 da faixa for de Janela ou velocidade fixa e o melhor de 2025 for Split Hi-Wall Inverter, o valor em R$ reflete tanto a troca de categoria/tecnologia quanto o ganho de eficiência.
+
+- Hipótese de uso do INMETRO: o Consumo_kWh_ano pressupõe o ciclo padrão sazonal de etiquetagem (2.080 h/ano); em casas ou escritórios com mais ou menos horas de uso, ou sob outra faixa de tributos/bandeira tarifária, o valor real na conta de luz muda proporcionalment
+
 ## 9. Declaração de Uso de IA
 
 Ferramentas de inteligência artificial foram utilizadas exclusivamente como apoio técnico na estruturação e revisão de código Python (limpeza, visualização com `matplotlib`/`seaborn` e `OneHotEncoder`), bem como na formatação da documentação em Markdown. A definição do problema, validação dos dados, execução no Google Colab e formulação das conclusões analíticas são de responsabilidade integral da autoria do projeto.
