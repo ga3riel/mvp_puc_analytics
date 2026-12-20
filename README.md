@@ -204,7 +204,18 @@ Ao avaliar a associação linear entre o `IDRS_corrigido` e os diferentes indica
 * Por isso, comparações justas de consumo e valoração financeira devem sempre ser feitas **estratificadas por faixa de BTU/h** ou normalizadas pela capacidade térmica, lembrando que correlação linear não implica causalidade e é sensível a *outliers* (como os registros com consumo anual subestimado).
 
 ## 9. Revisão Metodológica
-A revisão no Bloco 4 trocou a âncora financeira anterior — baseada no pior modelo de 2023, que misturava porte térmico, diferenças de catálogo (514 vs. 1.508 modelos) e anomalias como a queda em 18k — por um núcleo em 2025 (Consumo_por_1k_BTU e IDRS_corrigido, com economia vs. P50 e P75 na tarifa efetiva média da Light RJ 2026, **R$ 1,235/kWh)**.
+A revisão no Bloco 4 trocou a âncora financeira anterior — baseada no pior modelo de 2023, que misturava porte térmico, diferenças de catálogo (514 vs. 1.508 modelos) por um núcleo em 2025 (Consumo_por_1k_BTU e IDRS_corrigido, com economia vs. P50 e P75 na tarifa efetiva média da Light RJ 2026. Obtive uma economia prevista mais conservadora, porém menos superestimada. 
+
+| Faixa_BTU | n_modelos | idrs_mediana | kwh_1k_btu_mediana | econ_mediana_vs_p50_RS | econ_top10_vs_p50_RS | econ_mediana_vs_p75_RS |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **7,5k** | 5 | 4,50 | 57,00 | 0,00 | 105,47 | 91,39 |
+| **9k** | 218 | 5,72 | 40,53 | 0,00 | 97,07 | 32,11 |
+| **12k** | 271 | 5,80 | 40,42 | 0,00 | 118,07 | 52,39 |
+| **18k** | 223 | 6,00 | 40,22 | 0,00 | 165,49 | 70,40 |
+| **24k** | 255 | 6,00 | 40,36 | 0,00 | 197,97 | 102,51 |
+| **30k** | 145 | 5,86 | 40,67 | 0,00 | 286,52 | 58,04 |
+| **36k** | 156 | 5,61 | 42,97 | 0,00 | 281,02 | 46,93 |
+| **>=48k** | 199 | 5,57 | 41,00 | 0,00 | 471,77 | 207,97 |
 
 ## 10. Declaração de Uso de IA
 
