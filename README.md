@@ -109,10 +109,9 @@ Nota: Q1 = primeiro quartil; Q3 = terceiro quartil; p.p. = pontos percentuais. A
 - **Régua regulatória:** Como 92,98% da base de 2025 já está concentrada na Nota A, o corte **IDRS ≥ 7,00 Wh/Wh** discrimina com muito mais nitidez o avanço real do topo de eficiência (+8,50 p.p.).
 - **Valoração Financeira (Light RJ 2026):** Referência tarifária baseada na REH ANEEL nº 3.571/2026 (tarifa base sem tributos: **R$ 0,88056/kWh**; tarifa efetiva média adotada: **R$ 1,235/kWh**). A economia anual foi calculada contra uma referência fixa (o pior modelo de 2023 na mesma faixa de BTU):
 
-```text
-Economia Anual (R$) = max(0, Consumo_pior_2023_da_faixa - Consumo_modelo) × Tarifa (R$/kWh)
 
----
+**Economia Anual (R$) = max(0, Consumo_pior_2023_da_faixa - Consumo_modelo) × Tarifa (R$/kWh)**
+
 
 
 
@@ -154,6 +153,14 @@ mvp_puc_analytics/
 - **Catálogo $\ne$ Market Share:** As tabelas do INMETRO listam modelos homologados, não volume de vendas ou consumo real dos equipamentos instalada no país.
 - **Anomalias na fonte pública:** Correções como D1 (`CONSUL = 55,00 -> 5,50`) baseiam-se em evidência de domínio e inspeção, não em retificação oficial publicada pelo órgão.
 - **Campos estruturalmente ausentes:** Colunas como `Modelo` (Janela) vs. `Unidade Interna/Externa` (Split) e `Se outro fluido refrigerante, especificar` são nulas por característica do esquema, não por falha de coleta.
+
+## 8.1 Conclusão
+
+Entre **2023** e **2025**, o catálogo certificado de condicionadores de ar no PBE/INMETRO passou por expansão relevante de volume e por uma transição tecnológica consistente — com queda drástica da velocidade fixa, avanço expressivo do fluido **R-32** e elevação do patamar de **IDRS** —, sustentando **H1** em linhas gerais[cite: 2, 5, 7].
+
+Na prática analítica, a **Nota A** sob a régua antiga (**IDRS ≥ 5,50 Wh/Wh** para *Splits*) já não separa bem os equipamentos em 2025 (alta concentração na base), tornando o corte de **IDRS ≥ 7,00 Wh/Wh** mais informativo para acompanhar a prontidão ao cenário regulatório mais rígido[cite: 2, 5, 7]. Ainda assim, **H2** impõe cautela: comparações diretas de consumo e eficiência só fazem sentido dentro do mesmo tipo de equipamento e faixa de capacidade (`BTU/h`), e a auditoria prévia (correção de escala, duplicatas, truncamentos e anomalias de consumo) é decisiva para não enviesar médias e desvios[cite: 1, 2, 5, 10, 11].
+
+Por fim, **H3** reforça o limite da leitura financeira: a simulação de economia anual sob a referência tarifária da Light RJ (2026), comparada à base fixa de 2023 dentro de cada faixa de BTU, ajuda a ordenar cenários marginais de consumo, mas não substitui medições reais de uso residencial ou comercial nem custos operacionais completos (como instalação e manutenção)[cite: 1, 2, 4].
 
 ---
 
