@@ -184,6 +184,25 @@ Por fim, **H3** reforça o limite da leitura financeira: a simulação de econom
 
 - Hipótese de uso do INMETRO: o Consumo_kWh_ano pressupõe o ciclo padrão sazonal de etiquetagem (2.080 h/ano); em casas ou escritórios com mais ou menos horas de uso, ou sob outra faixa de tributos/bandeira tarifária, o valor real na conta de luz muda proporcionalment
 
+
+### Comparação dos Indicadores: Força da Correlação com o IDRS (Pearson)
+
+Ao avaliar a associação linear entre o `IDRS_corrigido` e os diferentes indicadores de consumo e potência (base de 2025), observa-se que a relação fica substancialmente mais nítida quando o efeito de escala térmica (capacidade em BTU/h) é removido:
+
+| Indicador | Correlação de Pearson ($r$) | Interpretação |
+| :--- | :---: | :--- |
+| **Consumo por 1.000 BTU** (`Consumo_por_1k_BTU`) | **-0,593** | Moderada, negativa |
+| **Consumo anual (kWh)** (`Consumo_kWh_num` / `raw`) | -0,276 | Fraca, negativa |
+| **Potência a 35 °C (carga parcial)** | -0,263 | Fraca, negativa |
+| **log(1 + consumo)** (`log1p_Consumo_kWh`) | -0,234 | Fraca, negativa |
+| **Potência a 29 °C (carga parcial)** | -0,211 | Fraca, negativa |
+
+
+**Síntese conclusiva:**
+* A correlação negativa em todos os indicadores confirma que modelos com maior eficiência sazonal (IDRS) tendem a demandar menor energia e potência.
+* O salto de magnitude de **$r = -0,276$** (consumo anual bruto) para **$r = -0,593$** (`Consumo_por_1k_BTU`) evidencia que o porte do aparelho mascara o ganho de eficiência quando os modelos são analisados de forma agregada.
+* Por isso, comparações justas de consumo e valoração financeira devem sempre ser feitas **estratificadas por faixa de BTU/h** ou normalizadas pela capacidade térmica, lembrando que correlação linear não implica causalidade e é sensível a *outliers* (como os registros com consumo anual subestimado).
+
 ## 9. Declaração de Uso de IA
 
 Ferramentas de inteligência artificial foram utilizadas exclusivamente como apoio técnico na estruturação e revisão de código Python (limpeza, visualização com `matplotlib`/`seaborn` e `OneHotEncoder`), bem como na formatação da documentação em Markdown. A definição do problema, validação dos dados, execução no Google Colab e formulação das conclusões analíticas são de responsabilidade integral da autoria do projeto.
