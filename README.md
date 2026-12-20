@@ -1,3 +1,6 @@
+
+Gabriel Pinto De Lira do Nascimento
+
 # Análise de Eficiência Energética e Gasto Energético em Condicionadores de Ar (INMETRO: 2023 vs. 2025)
 
 > **MVP — Pós-Graduação em Análise de Dados (PUC)**  
