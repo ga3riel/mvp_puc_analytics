@@ -25,7 +25,7 @@ Escolhi como tema então a análise da evolução tecnológica, regulatória e d
 Com a aproximação de regras mais rígidas de etiquetagem — passando da referência de $\text{IDRS} \ge 5,50\text{ Wh/Wh}$ (2023–2025) para $\text{IDRS} \ge 7,00\text{ Wh/Wh}$ nos novos critérios de Classe A em Splits (2026+) —, o estudo responde a três perguntas centrais:
 
 **1. Como o catálogo evoluiu em volume, distribuição de IDRS, rotação variável (*inverter*) e fluido refrigerante (R-32 vs. R-410A)?**
-   (inverter é um modo de equipamento mais economico que varia a rotação do motor de acordo com o uso, e não a plena capacidade como era antes. O Fluido R-32 é um padráo de gás mais recente e mais ecológico sendo sens[ivelmente menos prejudicial a camada de ozonio por exemplo e sendo mais eficiente energëticamente)
+   (inverter é um modo rotação do motor mais economico que varia a velocidade da rotação de acordo com o uso, e não de maneira fixa como era antes, com impacto no consumo e na variabilidade térmica da refrigeração do ambiente. O Fluido R-32 é um padráo de gás mais recente e mais ecológico sendo sensivelmente menos prejudicial a camada de ozonio por exemplo e sendo mais eficiente energéticamente)
    
 **3. Quais atributos técnicos explicam a eficiência e por que a comparação só é válida dentro da mesma faixa de capacidade ($\text{Btu/h}$)?**
 
