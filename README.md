@@ -6,7 +6,7 @@
 
 Aluno: Gabriel Pinto de Lira do Nascimento Matricula: 4052026000244
 
-Pos Graduação em Machine Learning e Analytics | Sprint 2
+Pós Graduação em Machine Learning e Analytics | Sprint 3
 
 MVP - Setembro de 2026
 
@@ -18,13 +18,18 @@ Repositório de engenharia, pré-processamento, auditoria de qualidade, análise
 
 ## 1. Resumo Executivo
 
-Este projeto analisa a evolução tecnológica, regulatória e de eficiência energética do catálogo brasileiro de condicionadores de ar certificados pelo INMETRO entre **2023** e **2025**.
+Em 2023 fiz uma pesquisa sobre ar condicionado, pois mudei de apartamento e comprei equipamentos novos.  Por conta disso tive acesso a uma base de dados do Inmetro que não existe mais, e consegui comparar com a base de 2025 e analisar a evolução da amostra de equipamentos testados além de ter observado insconsistências que foram tratadas nesse projeto. 
+
+Escolhi como tema então a analisa da evolução tecnológica, regulatória e de eficiência energética do catálogo brasileiro de condicionadores de ar certificados pelo INMETRO entre **2023** e **2025**.
 
 Com a aproximação de regras mais rígidas de etiquetagem — passando da referência de $\text{IDRS} \ge 5,50\text{ Wh/Wh}$ (2023–2025) para $\text{IDRS} \ge 7,00\text{ Wh/Wh}$ nos novos critérios de Classe A em Splits (2026+) —, o estudo responde a três perguntas centrais:
 
-1. Como o catálogo evoluiu em volume, distribuição de IDRS, rotação variável (*inverter*) e fluido refrigerante (R-32 vs. R-410A)?
-2. Quais atributos técnicos explicam a eficiência e por que a comparação só é válida dentro da mesma faixa de capacidade ($\text{Btu/h}$)?
-3. Qual é a economia financeira potencial anual ao escolher modelos mais eficientes em comparação à referência fixa de 2023 (cenário tarifário Light RJ 2026)?
+**1. Como o catálogo evoluiu em volume, distribuição de IDRS, rotação variável (*inverter*) e fluido refrigerante (R-32 vs. R-410A)?**
+   (inverter é um modo de equipamento mais economico que varia a rotação do motor de acordo com o uso, e não a plena capacidade como era antes. O Fluido R-32 é um padráo de gás mais recente e mais ecológico sendo sens[ivelmente menos prejudicial a camada de ozonio por exemplo e sendo mais eficiente energëticamente)
+   
+**3. Quais atributos técnicos explicam a eficiência e por que a comparação só é válida dentro da mesma faixa de capacidade ($\text{Btu/h}$)?**
+
+**4. Qual é a economia financeira potencial anual ao escolher modelos mais eficientes em comparação à referência fixa de 2023 (cenário tarifário Light RJ 2026)?**
 
 ---
 
