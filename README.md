@@ -20,7 +20,7 @@ Repositório de engenharia, pré-processamento, auditoria de qualidade, análise
 
 Contexto: Em 2023 fiz uma pesquisa sobre novos ar condicionados, pois mudei de apartamento e precisei comprar equipamentos novos.  Por conta disso tive acesso a uma base de dados do INMETRO que não existe mais, e por conta do MVP desidi comparar com a base de 2025. 
 
-Escolhi como tema então a análise da evolução tecnológica, regulatória e de eficiência energética do catálogo brasileiro de condicionadores de ar certificados pelo INMETRO entre **2023** e **2025**.
+Escolhi como tema então a análise da evolução tecnológica, regulatória e de eficiência energética do catálogo brasileiro de condicionadores de ar certificados pelo INMETRO entre **2023** e **2025**. Considero o tema extremamente relevante, visto a atual crise climática, com grande impacto na oferta e preço da energia.
 
 Com a aproximação de regras mais rígidas de etiquetagem — passando da referência de $\text{IDRS} \ge 5,50\text{ Wh/Wh}$ (2023–2025) para $\text{IDRS} \ge 7,00\text{ Wh/Wh}$ nos novos critérios de Classe A em Splits (2026+) —, o estudo responde a três perguntas centrais:
 
