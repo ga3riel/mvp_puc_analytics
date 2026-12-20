@@ -1,7 +1,14 @@
 
-Gabriel Pinto De Lira do Nascimento
 
-# Análise de Eficiência Energética e Gasto Energético em Condicionadores de Ar (INMETRO: 2023 vs. 2025)
+
+# MVP PUC RIO Sprint 3: Análise de Dados e Boas Práticas
+Análise de Eficiência Energética e Gasto Energético em Condicionadores de Ar (INMETRO: 2023 vs. 2025)
+
+Aluno: Gabriel Pinto de Lira do Nascimento Matricula: 4052026000244
+
+Pos Graduação em Machine Learning e Analytics | Sprint 2
+
+MVP - Setembro de 2026
 
 > **MVP — Pós-Graduação em Análise de Dados (PUC)**  
 > Repositório de engenharia, pré-processamento, auditoria de qualidade, análise exploratória comparativa e valoração financeira (tarifa Light RJ 2026) das tabelas públicas do Programa Brasileiro de Etiquetagem (PBE/INMETRO).
