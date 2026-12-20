@@ -38,6 +38,12 @@ Com a aproximação de regras mais rígidas de etiquetagem — passando da refer
 
 ## 3. Fontes de Dados e Reprodutibilidade
 
+- **Base 2025:** Obtida diretamente do portal oficial do INMETRO: condicionadores-de-ar.pdf (e versionada em CSV no repositório do projeto para garantir reprodutibilidade sem depender do PDF remoto).
+https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/condicionadores-de-ar/condicionadores-de-ar.pdf/view
+
+
+- **Base 2023:** Baixada originalmente do mesmo portal oficial do PBE/INMETRO (v. 22/12/2023), porém o link/arquivo original de 2023 não está mais disponível para download direto no site do INMETRO — o órgão passou a exibir apenas as tabelas mais recentes/vigentes. Por esse motivo, a cópia local obtida previamente foi preservada e versionada no repositório público do projeto no GitHub (Condicionadores de ar_IRDS_2023_Inmetro.csv).
+
 Os dados brutos são carregados diretamente via URL pública (`raw.githubusercontent.com`), sem dependência de credenciais ou caminhos locais:
 
 | Base | Origem | URL Pública | Escopo Bruto |
