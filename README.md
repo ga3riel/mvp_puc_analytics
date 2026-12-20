@@ -72,7 +72,18 @@ Para facilitar a leitura imediata em todo o notebook:
   - Normalização de `Marca` (ex.: unificação de `KOMECO` e `Komeco`), remoção de 3 duplicatas exatas em 2025 ($1.511 \rightarrow 1.508$), e sinalização dos 3 registros da **GREE** com capacidade truncada ($12$, $30$, $120\text{ Btu/h}$) via `Flag_BTU_truncado`.
     
 - **D3 — Limpeza e seleção:**
-  - Foram retirados cerca de 29 registros que indicavam discrepância no consumo anual bem como na nota IRDS ao se comparar aos demais. 
+  - Foram retirados cerca de 29 registros que indicavam discrepância no consumo anual bem como na nota IRDS ao se comparar aos demais.
+ 
+
+### Diagnóstico de EDA e Qualidade Exploratória
+
+Antes da agregação final em 2023 vs. 2025, a análise exploratória (EDA) foi estruturada para separar **efeito de escala**, **desbalanceamento regulatório** e **ruído de registro**:
+
+- **Completude e *missings*:** a variável de eficiência (`IDRS`) não apresenta nulos críticos após a auditoria, enquanto lacunas em colunas específicas de arquitetura (*Split* vs. *Janela*) são tratadas como ausências estruturais, não como perda de coleta.
+- **Extremos, assimetria e dispersão:** a concentração próxima ao piso regulatório (`5,50 Wh/Wh`) e a correção da escala anômala da **CONSUL** (`55,00` → `5,50 Wh/Wh` em coluna derivada) evitam distorção severa de média e desvio-padrão (ex.: redução do DP de `1,96` para `0,83 Wh/Wh` na leitura de 2025 reportada na EDA).
+- **Frequências e desbalanceamento:** o catálogo de 2025 é altamente concentrado em **Nota A**, **Split Hi-Wall**, **rotação variável (*inverter*)** e **R-32**, exigindo estratificação por `Tipo` e `Faixa_BTU` para evitar conclusões enviesadas por subgrupos pequenos.
+- **Relações numéricas e não causalidade:** diagnósticos numéricos (média, mediana, moda, DP, Q1/Q3, ausências) e correlações de Pearson/dispersões servem para distinguir capacidade/consumo de eficiência relativa, sem extrapolar causalidade.
+- **Detalhamento completo:** o desdobramento tabular (estatísticas numéricas, frequências categóricas e correlações) está documentado no notebook principal e em `Bloco2, Analise Exploratoria Comparativa `.
 
 
 ---
@@ -95,12 +106,15 @@ Nota: Q1 = primeiro quartil; Q3 = terceiro quartil; p.p. = pontos percentuais. A
 
 ### Síntese dos Resultados
 - **Salto tecnológico:** A velocidade fixa caiu de ~20% em 2023 para apenas 1,52% (23 modelos) em 2025, enquanto o fluido R-32 saltou de ~36% para 83,6%.
-- **Régua regulatória:** Como 92,98% da base de 2025 já está concentrada na Nota A, o corte $\text{IDRS} \ge 7,00\text{ Wh/Wh}$ discrimina com muito mais nitidez o avanço real do topo de eficiência ($+8,50\text{ p.p.}$).
-- **Valoração Financeira (Light RJ 2026):** Referência tarifária baseada na REH ANEEL nº 3.571/2026 (tarifa base sem tributos: $\text{R\$ } 0,88056/\text{kWh}$; tarifa efetiva média adotada: $\text{R\$ } 1,235/\text{kWh}$). A economia anual foi calculada contra uma referência fixa (o pior modelo de 2023 na mesma faixa de BTU):
+- **Régua regulatória:** Como 92,98% da base de 2025 já está concentrada na Nota A, o corte **IDRS ≥ 7,00 Wh/Wh** discrimina com muito mais nitidez o avanço real do topo de eficiência (+8,50 p.p.).
+- **Valoração Financeira (Light RJ 2026):** Referência tarifária baseada na REH ANEEL nº 3.571/2026 (tarifa base sem tributos: **R$ 0,88056/kWh**; tarifa efetiva média adotada: **R$ 1,235/kWh**). A economia anual foi calculada contra uma referência fixa (o pior modelo de 2023 na mesma faixa de BTU):
 
-$$\text{Economia Anual (R\$)} = \max\left(0,\; \text{Consumo}_{\text{pior 2023 da faixa}} - \text{Consumo}_{\text{modelo}}\right) \times \text{Tarifa (R\$/kWh)}$$
+```text
+Economia Anual (R$) = max(0, Consumo_pior_2023_da_faixa - Consumo_modelo) × Tarifa (R$/kWh)
 
 ---
+
+
 
 ## 6. Estrutura do Repositório e Artefatos Gerados
 
@@ -109,7 +123,7 @@ mvp_puc_analytics/
 ├── Condicionadores de ar_IRDS_2023_Inmetro.csv      # Base bruta 2023
 ├── condicionadores_de_ar_2025_IRDS_inmetro.csv      # Base bruta 2025
 ├── README.md                                        # Este documento
-├── [notebook_principal].ipynb                       # Pipeline completo (Google Colab)
+├── [nmvp_picRio_Analytics_ar_condiconado].ipynb                       # Pipeline completo (Google Colab)
 └── outputs/                                         # Gerados na execução do notebook
     ├── inmetro_2023_preprocessado.csv
     ├── inmetro_2025_preprocessado.csv
