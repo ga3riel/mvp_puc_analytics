@@ -1,5 +1,5 @@
-﻿Fornecedor;Marca;Tipo;Unidade Interna (Split);Unidade externa (split);Modelo (Janela);Funçao;Tensão;Rotação;"FLUIDO
-REFRIGERANTE";Nº de Registro;BTUS;Whatts;"Carga total (100%) 35C Capacidade
+﻿Fornecedor;Marca;Tipo;Unidade Interna (Split);Unidade externa (split);Modelo (Janela);Funçao;Tensão;Rotação;FLUIDO
+REFRIGERANTE;Nº de Registro;BTUS;Whatts;"Carga total (100%) 35C Capacidade
 ØTOTAL(35)";"Carga total (100%) 35C Consumo
 ØTOTAL(35)";"Carga parcial (50%) 35C Capacidade
 ØPARCIAL(35)";"Carga parcial (50%) 35C Consumo
