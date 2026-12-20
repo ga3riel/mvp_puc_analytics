@@ -18,9 +18,9 @@ Repositório de engenharia, pré-processamento, auditoria de qualidade, análise
 
 ## 1. Resumo Executivo
 
-Em 2023 fiz uma pesquisa sobre ar condicionado, pois mudei de apartamento e comprei equipamentos novos.  Por conta disso tive acesso a uma base de dados do Inmetro que não existe mais, e consegui comparar com a base de 2025 e analisar a evolução da amostra de equipamentos testados além de ter observado insconsistências que foram tratadas nesse projeto. 
+Em 2023 fiz uma pesquisa sobre novos ar condicionados, pois mudei de apartamento e precisei comprei equipamentos novos.  Por conta disso tive acesso a uma base de dados do Inmetro que não existe mais, e consegui comparar com a base de 2025. 
 
-Escolhi como tema então a analisa da evolução tecnológica, regulatória e de eficiência energética do catálogo brasileiro de condicionadores de ar certificados pelo INMETRO entre **2023** e **2025**.
+Escolhi como tema então a análise da evolução tecnológica, regulatória e de eficiência energética do catálogo brasileiro de condicionadores de ar certificados pelo INMETRO entre **2023** e **2025**.
 
 Com a aproximação de regras mais rígidas de etiquetagem — passando da referência de $\text{IDRS} \ge 5,50\text{ Wh/Wh}$ (2023–2025) para $\text{IDRS} \ge 7,00\text{ Wh/Wh}$ nos novos critérios de Classe A em Splits (2026+) —, o estudo responde a três perguntas centrais:
 
