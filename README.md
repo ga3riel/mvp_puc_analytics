@@ -203,6 +203,9 @@ Ao avaliar a associação linear entre o `IDRS_corrigido` e os diferentes indica
 * O salto de magnitude de **$r = -0,276$** (consumo anual bruto) para **$r = -0,593$** (`Consumo_por_1k_BTU`) evidencia que o porte do aparelho mascara o ganho de eficiência quando os modelos são analisados de forma agregada.
 * Por isso, comparações justas de consumo e valoração financeira devem sempre ser feitas **estratificadas por faixa de BTU/h** ou normalizadas pela capacidade térmica, lembrando que correlação linear não implica causalidade e é sensível a *outliers* (como os registros com consumo anual subestimado).
 
-## 9. Declaração de Uso de IA
+## 9. Revisão Metodológica
+A revisão no Bloco 4 trocou a âncora financeira anterior — baseada no pior modelo de 2023, que misturava porte térmico, diferenças de catálogo (514 vs. 1.508 modelos) e anomalias como a queda em 18k — por um núcleo em 2025 (Consumo_por_1k_BTU e IDRS_corrigido, com economia vs. P50 e P75 na tarifa efetiva média da Light RJ 2026, **R$ 1,235/kWh)**.
+
+## 10. Declaração de Uso de IA
 
 Ferramentas de inteligência artificial foram utilizadas exclusivamente como apoio técnico na estruturação e revisão de código Python (limpeza, visualização com `matplotlib`/`seaborn` e `OneHotEncoder`), bem como na formatação da documentação em Markdown. A definição do problema, validação dos dados, execução no Google Colab e formulação das conclusões analíticas são de responsabilidade integral da autoria do projeto.
