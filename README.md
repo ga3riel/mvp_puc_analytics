@@ -162,6 +162,18 @@ Na prática analítica, a **Nota A** sob a régua antiga (**IDRS ≥ 5,50 Wh/Wh*
 
 Por fim, **H3** reforça o limite da leitura financeira: a simulação de economia anual sob a referência tarifária da Light RJ (2026), comparada à base fixa de 2023 dentro de cada faixa de BTU, ajuda a ordenar cenários marginais de consumo, mas não substitui medições reais de uso residencial ou comercial nem custos operacionais completos (como instalação e manutenção)[cite: 1, 2, 4].
 
+### Modelo Mais Econômico por Faixa de BTU (2025 vs. Base 2023)
+| Faixa_BTU | Fabricante | Modelo_Mais_Economico | IDRS_corrigido | Consumo_kWh_ano | Ref_Pior_2023_kWh | Econ_kWh_ano | Econ_Max_1ano_RS |
+| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| **7,5k** | CONSUL | CCK07CBXNA | 5.10 | 325.0 | 805.15 | 480.15 | 592.99 |
+| **9k** | VIX | AS-09UW2RLDDK00_IDU / AS-09UW2RLDDK00_ODU | 9.25 | 216.0 | 1040.00 | 824.00 | 1017.64 |
+| **12k** | SAMSUNG | AR60H12C1AWNAZ + AR60H12C1AWXAZ | 7.00 | 287.0 | 1369.00 | 1082.00 | 1336.27 |
+| **18k** | TECHFRIO | ECO18IND / ECO18OUT | 7.00 | 315.0 | 2195.32 | 1880.32 | 2322.20 |
+| **24k** | SAMSUNG | AR60H24C1AWNAZ + AR60H24C1AWXAZ | 7.00 | 416.0 | 2474.00 | 2058.00 | 2541.63 |
+| **30k** | AIWA | AWS-AC-30QF | 7.00 | 802.0 | 3256.38 | 2454.38 | 3031.16 |
+| **36k** | HAIER | HSQA-36RH1MAP/IN + HSQA-36RH1MAP/OU | 7.18 | 1163.0 | 4050.00 | 2887.00 | 3565.44 |
+| **>=48k** | CARRIER | 38CQVF48515MCA / 42ZQVF48C5A | 7.00 | 1660.9 | 6285.00 | 4624.10 | 5710.76 |
+
 ---
 
 ## 9. Declaração de Uso de IA
