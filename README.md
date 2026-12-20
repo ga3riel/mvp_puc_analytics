@@ -79,15 +79,17 @@ Para facilitar a leitura imediata em todo o notebook:
 
 ## 5. Principais Achados Comparativos (2023 vs. 2025)
 
-| Indicador / Métrica | Base 2023 ($n=514$)* | Base 2025 ($n=1.508$)* | Variação ($2023 \rightarrow 2025$) |
-| :--- | :---: | :---: | :---: |
-| **IDRS Médio ($\text{Wh/Wh}$)** | $5,62$ | $6,06$ | $+0,44\text{ Wh/Wh}$ |
-| **IDRS Mediano ($\text{Wh/Wh}$)** | $5,70$ | $5,77$ | $+0,07\text{ Wh/Wh}$ |
-| **IDRS — $Q_1 / Q_3$ ($\text{Wh/Wh}$)** | $5,50 / 6,31$ | $5,50 / 6,50$ | $0,00 / +0,19\text{ Wh/Wh}$ |
-| **Modelos com Nota A** | $85,88\%$ (444)* | $92,98\%$ (1.405)* | $+7,10\text{ p.p.}$ |
-| **Modelos com $\text{IDRS} \ge 7,0\text{ Wh/Wh}$** | $13,60\%$ ($\approx 70$) | $22,10\%$ ($\approx 333$) | $+8,50\text{ p.p.}$ |
-| **Velocidade Variável (*Inverter*)** | $80,00\%$ | $98,50\%$ | $+18,50\text{ p.p.}$ |
-| **Fluido Refrigerante R-32** | $36,40\%$ | $83,60\%$ | $+47,20\text{ p.p.}$ |
+| Indicador / Métrica | Base 2023 (n=514) | Base 2025 (n=1.508) | Variação (2025 - 2023) |
+| :--- | ---: | ---: | ---: |
+| IDRS médio (Wh/Wh) | 5,62 | 6,06 | +0,44 Wh/Wh |
+| IDRS mediano (Wh/Wh) | 5,70 | 5,77 | +0,07 Wh/Wh |
+| IDRS Q1 / Q3 (Wh/Wh) | 5,50 / 6,31 | 5,50 / 6,50 | 0,00 / +0,19 Wh/Wh |
+| Modelos com Nota A | 85,88% (444) | 92,98% (1.405) | +7,10 p.p. |
+| Modelos com IDRS ≥ 7,0 Wh/Wh | 13,60% (aprox. 70) | 22,10% (aprox. 333) | +8,50 p.p. |
+| Velocidade variável (Inverter) | 80,00% | 98,50% | +18,50 p.p. |
+| Fluido refrigerante R-32 | 36,40% | 83,60% | +47,20 p.p. |
+
+Nota: Q1 = primeiro quartil; Q3 = terceiro quartil; p.p. = pontos percentuais. As contagens indicadas como "aprox." são estimativas.
 
 *\*Nota: contagens exatas de rótulos brutos (517 / 1.511) e tabela deduplicada (514 / 1.508) estão documentadas nas células de auditoria do notebook.*
 
