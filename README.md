@@ -29,7 +29,7 @@ Com a aproximação de regras mais rígidas de etiquetagem — passando da refer
    
 **3. Qual o impacto da evolução técnica e regulatória na economia de energia? Quanto dos atributos técnicos impactam na economia?**
 
-**4. Qual é a economia financeira potencial anual ao escolher modelos mais eficientes em comparação à uma referência fixa de 2023 (com o cenário tarifário da Light na cidade do Rio de Janeiro, em 2026)?**
+**4. Qual é a economia financeira potencial anual ao escolher modelos mais eficientes em comparação à uma referência fixa de 2023 (com o cenário tarifário da Light na cidade do Rio de Janeiro, em 2026)?** Vale a pena trocar de equipamento? Qual a escala da economia?
 
 ---
 
