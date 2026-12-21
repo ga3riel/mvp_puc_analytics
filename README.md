@@ -72,7 +72,8 @@ Para facilitar a leitura imediata em todo o notebook:
   - Normalização de `Marca` (ex.: unificação de `KOMECO` e `Komeco`), remoção de 3 duplicatas exatas em 2025 ($1.511 \rightarrow 1.508$), e sinalização dos 3 registros da **GREE** com capacidade truncada ($12$, $30$, $120\text{ Btu/h}$) via `Flag_BTU_truncado`.
     
 - **D3 — Limpeza e seleção:**
-  - Foram retirados cerca de 29 registros que indicavam discrepância no consumo anual bem como na nota IRDS ao se comparar aos demais.
+  - Foram retirados cerca de 29 registros que indicavam discrepância no consumo anual bem como na nota IRDS ao se comparar aos demais. As tabelas do INMETRO (especialmente 2025, que é mais extensa) trazem campos administrativos, de ensaio ou complementares — como número de registro, status de modelo/registro, carga de fluido, potência em espera, especificações de ensaio por temperatura ou colunas legadas
+  - tanto em pre_processar_2023 quanto em pre_processar_2025, o snapshot é montado manualmente com 12 campos (identificação, Tipo, Rotacao, Fluido, BTU, Watts, IDRS, Consumo_* e Nota)
  
 
 ### Diagnóstico de EDA e Qualidade Exploratória
