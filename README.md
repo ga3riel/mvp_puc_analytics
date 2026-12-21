@@ -24,20 +24,16 @@ Escolhi como tema então a análise da evolução tecnológica, regulatória e d
 
 Com a aproximação de regras mais rígidas de etiquetagem — passando da referência de $\text{IDRS} \ge 5,50\text{ Wh/Wh}$ (2023–2025) para $\text{IDRS} \ge 7,00\text{ Wh/Wh}$ nos novos critérios de Classe A em Splits (2026+) —, o estudo responde a três perguntas centrais:
 
-**1. Como o catálogo evoluiu em volume, distribuição de IDRS, rotação variável (*inverter*) e fluido refrigerante (R-32 vs. R-410A)?**
-   (inverter é um modo rotação do motor mais economico que varia a velocidade da rotação de acordo com o uso, e não de maneira fixa como era antes, com impacto no consumo e na variabilidade térmica da refrigeração do ambiente. O Fluido R-32 é um padráo de gás mais recente e mais ecológico sendo sensivelmente menos prejudicial a camada de ozonio por exemplo e sendo mais eficiente energéticamente)
-   
-**3. Qual o impacto da evolução técnica e regulatória na economia de energia? Quanto dos atributos técnicos impactam na economia?**
-
-**4. Qual é a economia financeira potencial anual ao escolher modelos mais eficientes em comparação à uma referência fixa de 2023 (com o cenário tarifário da Light na cidade do Rio de Janeiro, em 2026)?** Vale a pena trocar de equipamento? Qual a escala da economia?
-
----
 
 ## 2. Hipóteses do MVP
 
-- **H1 — Evolução regulatória e de portfólio ($2023 \rightarrow 2025$):** O catálogo certificado cresceu e deslocou sua distribuição de IDRS para patamares mais altos, reduzindo significativamente a cauda de modelos antigos de baixa eficiência (velocidade fixa e R-410A).
-- **H2 — Consistência técnica por segmento:** Indicadores técnicos (Tipo, Rotação e Fluido Refrigerante) explicam parte relevante do IDRS, mas comparações de consumo e eficiência só são válidas dentro da mesma faixa de $\text{BTU/h}$ e tipo, evitando confusão de escala (ex.: *Split Hi-Wall* vs. *Janela*). 
-- **H3 — Retorno financeiro marginal (simulação 1 ano):** Um IDRS superior dentro do mesmo segmento tende a reduzir o custo energético anual, qual é a escala dessa economia?
+**1. Como o catálogo evoluiu em volume, distribuição de IDRS, rotação variável (*inverter*) e fluido refrigerante (R-32 vs. R-410A)?**
+   (inverter é um modo rotação do motor mais economico que varia a velocidade da rotação de acordo com o uso, e não de maneira fixa como era antes, com impacto no consumo e na variabilidade térmica da refrigeração do ambiente. O Fluido R-32 é um padráo de gás mais recente e mais ecológico sendo sensivelmente menos prejudicial a camada de ozonio por exemplo e sendo mais eficiente energéticamente)
+   
+**3. Qual o impacto da evolução técnica e regulatória na economia de energia? Quanto dos atributos técnicos impactam na economia?**  Indicadores técnicos (Tipo, Rotação e Fluido Refrigerante) explicam parte relevante do IDRS, mas comparações de consumo e eficiência só são válidas dentro da mesma faixa de $\text{BTU/h}$ e tipo, evitando confusão de escala (ex.: *Split Hi-Wall* vs. *Janela*).
+
+**4. Qual é a economia financeira potencial anual ao escolher modelos mais eficientes em comparação à uma referência fixa de 2023 (com o cenário tarifário da Light na cidade do Rio de Janeiro, em 2026)?**  Um IDRS superior dentro do mesmo segmento tende a reduzir o custo energético anual, qual é a escala dessa economia? Vale a pena trocar de equipamento?
+
 
 ---
 
