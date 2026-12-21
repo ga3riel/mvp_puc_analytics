@@ -35,9 +35,9 @@ Com a aproximação de regras mais rígidas de etiquetagem — passando da refer
 
 ## 2. Hipóteses do MVP
 
-- **H1 — Evolução regulatória e de portfólio ($2023 \rightarrow 2025$):** O catálogo certificado cresceu e deslocou sua distribuição de IDRS para patamares mais altos, reduzindo drasticamente a cauda de modelos antigos de baixa eficiência (velocidade fixa e R-410A).
-- **H2 — Consistência técnica por segmento:** Indicadores técnicos (Tipo, Rotação e Fluido Refrigerante) explicam parte relevante do IDRS, mas comparações de consumo e eficiência só são válidas dentro da mesma faixa de $\text{BTU/h}$ e tipo, evitando confusão de escala (ex.: *Split Hi-Wall* vs. *Janela*).
-- **H3 — Retorno financeiro marginal (simulação 1 ano):** Um IDRS superior dentro do mesmo segmento tende a reduzir o custo energético anual;
+- **H1 — Evolução regulatória e de portfólio ($2023 \rightarrow 2025$):** O catálogo certificado cresceu e deslocou sua distribuição de IDRS para patamares mais altos, reduzindo significativamente a cauda de modelos antigos de baixa eficiência (velocidade fixa e R-410A).
+- **H2 — Consistência técnica por segmento:** Indicadores técnicos (Tipo, Rotação e Fluido Refrigerante) explicam parte relevante do IDRS, mas comparações de consumo e eficiência só são válidas dentro da mesma faixa de $\text{BTU/h}$ e tipo, evitando confusão de escala (ex.: *Split Hi-Wall* vs. *Janela*). 
+- **H3 — Retorno financeiro marginal (simulação 1 ano):** Um IDRS superior dentro do mesmo segmento tende a reduzir o custo energético anual, qual é a escala dessa economia?
 
 ---
 
@@ -109,6 +109,7 @@ Nota: Q1 = primeiro quartil; Q3 = terceiro quartil; p.p. = pontos percentuais. A
 - **Salto tecnológico:** A velocidade fixa caiu de ~20% em 2023 para apenas 1,52% (23 modelos) em 2025, enquanto o fluido R-32 saltou de ~36% para 83,6%.
 - **Régua regulatória:** Como 92,98% da base de 2025 já está concentrada na Nota A, o corte **IDRS ≥ 7,00 Wh/Wh** discrimina com muito mais nitidez o avanço real do topo de eficiência (+8,50 p.p.).
 - **Valoração Financeira (Light RJ 2026):** Referência tarifária baseada na REH ANEEL nº 3.571/2026 (tarifa base sem tributos: **R$ 0,88056/kWh**; tarifa efetiva média adotada: **R$ 1,235/kWh**). A economia anual foi calculada contra uma referência fixa (o pior modelo de 2023 na mesma faixa de BTU):
+- A economia para a maioria das categorias ficou acima de 60% sobre o pior valor por categorias de 2023, simulando um cenário extremo de economia (Bloco 3). Por conta disso foi feita uma outra simulação de cenário (bloco 4) que usa o valor da mediana e Quantis tendo como referencia apenas os prórpios modelos de 2025 com uma economia de até 20% a maior sobre a mediana.
 
 
 **Economia Anual (R$) = max(0, Consumo_pior_2023_da_faixa - Consumo_modelo) × Tarifa (R$/kWh)**
